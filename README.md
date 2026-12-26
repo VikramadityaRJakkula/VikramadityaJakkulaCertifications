@@ -7,4 +7,6 @@ Vikramaditya Jakkula Certifications
 
 ## [Visit Google Books](https://www.google.com/search?udm=36&q=inauthor%3Avikramaditya+jakkula)
 
+## [More Google Books](https://www.google.com/search?udm=36&q=vikramaditya+reddy+jakkula)
+
 ## [Visit Amazon Kindle](https://www.amazon.in/dp/B0DX7547R7?lv=shuf&channelId=520&plpRedirect=mhFallback)
